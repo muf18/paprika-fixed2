@@ -1,0 +1,3 @@
+[workspace]
+members = ["proto", "stream-core", "stream-server"]
+resolver = "2"

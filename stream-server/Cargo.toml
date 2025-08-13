@@ -1,0 +1,21 @@
+[package]
+name = "stream-server"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1"
+axum = { version = "0.7", features = ["ws"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "net"] }
+futures = "0.3"
+tokio-stream = "0.1"
+prost = "0.13"
+prost-types = "0.13"
+time = { version = "0.3", features = ["formatting", "macros"] }
+tokio-tungstenite = "0.21"
+tungstenite = "0.21"
+proto = { path = "../proto" }
+stream-core = { path = "../stream-core" }
+dashmap = "6"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["fmt", "env-filter"] }
